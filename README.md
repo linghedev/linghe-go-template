@@ -459,7 +459,7 @@ go run ./tools/dev test integration
 
 ## 自动部署
 
-部署流程参考 [Linghe Java Backend Template](https://github.com/aiShuiJiaoDeXioShou/linghe-java-backend-template)：
+部署流程参考 [Linghe Java Backend Template](https://github.com/linghedev/linghe-java-backend-template)：
 
 | Git 分支 | GitHub Environment | 配置文件 | 部署目标 |
 | --- | --- | --- | --- |
